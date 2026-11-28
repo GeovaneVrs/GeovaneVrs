@@ -1,7 +1,7 @@
 {
   "username": "GeovaneVrs",
-  "fetched_at": "2026-11-27T18:55:23Z",
-  "total_reported": 452,
+  "fetched_at": "2026-11-28T17:29:58Z",
+  "total_reported": 453,
   "days": [
     {
       "date": "2025-11-23",
@@ -2588,9 +2588,16 @@
     },
     {
       "date": "2026-11-27",
+      "count": 1,
+      "level": 1,
+      "row": 5,
+      "col": 52
+    },
+    {
+      "date": "2026-11-28",
       "count": 0,
       "level": 0,
-      "row": 5,
+      "row": 6,
       "col": 52
     }
   ]
